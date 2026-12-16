@@ -82,8 +82,6 @@ StockFlow/
 
 ```
 
-*The structure is illustrative; adjust it to match the actual project folders.*
-
 ## Installation and Setup
 
 ### Prerequisites
@@ -149,13 +147,10 @@ npm run dev
 ```
 
 ### 4. Database Configuration
-
 1. Create a MySQL database named `stockflow`.
 2. Configure the database credentials in the backend `.env` file.
-3. Execute the database initialization SQL script to create the required tables.
-4. Ensure the MySQL server is running before starting the backend.
-
-Refer to the backend database scripts for the table definitions and configuration.
+3. Execute `backend/database.sql` to create the required tables.
+4. Ensure the MySQL server is running.
 
 ### 5. Initial Admin Setup
 
